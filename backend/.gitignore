@@ -1,0 +1,7 @@
+uploads/
+compressor/*.o
+compressor/compress
+compressor/img2pdf
+node_modules/
+dist/
+.env
